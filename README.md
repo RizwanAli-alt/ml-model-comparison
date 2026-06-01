@@ -1,4 +1,4 @@
-# ML Model Comparison Platform - Assignment #4
+# AI Model Arena — ML Model Comparison Platform
 
 A comprehensive Streamlit application for comparing multiple Machine Learning models on standard datasets.
 
@@ -122,14 +122,14 @@ The app provides:
 - Detailed metrics table
 - Downloadable CSV results
 
-## Assignment Requirements Met
+## Project Requirements Met
 
-✅ Applied three ML models on standard dataset
-✅ At least one Deep Learning model (Neural Network)
-✅ Results comparison with multiple metrics
-✅ Group of 2-3 students support
-✅ Clean, efficient design
-✅ Professional documentation
+- ✅ Applied three ML models on standard dataset
+- ✅ At least one Deep Learning model (Neural Network)
+- ✅ Results comparison with multiple metrics
+- ✅ Group of 2-3 students support
+- ✅ Clean, efficient design
+- ✅ Professional documentation
 
 ## Tips for Best Results
 
@@ -168,16 +168,16 @@ ML/
 - **Matplotlib/Seaborn**: Visualizations
 - **NumPy**: Numerical operations
 
-## Assignment Submission
+## Project Submission
 
-For Assignment #4 submission, include:
+For project submission or portfolio inclusion, include:
 1. This entire project folder
 2. Screenshots of results
 3. Brief report on findings (which model performed best and why)
 
 ## License
 
-This project is created for educational purposes as part of Assignment #4.
+This project was developed for educational purposes.
 
 ## Contact
 
@@ -185,4 +185,4 @@ For questions or issues, please contact your course instructor.
 
 ---
 
-**Assignment #4** | ML Model Comparison Platform | Machine Learning Course
+**AI Model Arena** | ML Model Comparison Platform | Machine Learning Course

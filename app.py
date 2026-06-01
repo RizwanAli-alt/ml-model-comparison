@@ -335,8 +335,8 @@ st.markdown('<p class="sub-header">Advanced Machine Learning Model Comparison Pl
 # Assignment info banner
 st.markdown("""
 <div class="info-box">
-    <span style="font-family: 'Orbitron', monospace; color: #a855f7;">📋 ASSIGNMENT #4</span><br>
-    <span style="color: #e2e8f0;">Apply 3 ML models on a standard dataset • At least 1 Deep Learning model • Compare results comprehensively</span>
+    <span style="font-family: 'Orbitron', monospace; color: #a855f7;">📌 Project</span><br>
+    <span style="color: #e2e8f0;">AI Model Arena — Portfolio project: train and compare multiple ML models with visualizations and comprehensive metrics</span>
 </div>
 """, unsafe_allow_html=True)
 
