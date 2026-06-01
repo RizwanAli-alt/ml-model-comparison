@@ -53,6 +53,10 @@ streamlit run app.py
    - **Train Models**: Click "Train Models" to train all selected models
    - **Compare Results**: Click "Compare Results" to see detailed comparisons
 
+## Live Demo
+
+Try the live app here: [Live Demo — Streamlit app](https://ml-model-comparison.streamlit.app/)
+
 ## Custom Dataset Format
 
 If uploading a custom CSV file, ensure it has:
